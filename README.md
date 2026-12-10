@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/vardhanak/conform/main/assets/icon.png" width="128" alt="Conform icon"></p>
+
 # Homebrew tap for Conform
 
 [Conform](https://github.com/vardhanak/conform) reduces files to a size limit and converts them
